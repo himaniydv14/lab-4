@@ -1,6 +1,5 @@
 # Python Lab Assessment
 ## Question 1: NumPy Array Analyzer ('numpy_array.py')
-### Sample 1: Positive Integers
 **Input:**
 Enter n: 6
 Enter 6 space-separated integers: 10 20 30 40 50 60
